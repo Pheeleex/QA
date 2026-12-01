@@ -1,0 +1,42 @@
+# dependencies
+node_modules/
+
+# Expo local state
+.expo/
+dist/
+web-build/
+
+# Native iOS output is not needed for Android EAS builds.
+/ios
+
+# Native build artifacts
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+android/.gradle/
+android/build/
+android/app/build/
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+example
